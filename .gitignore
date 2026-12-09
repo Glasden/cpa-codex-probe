@@ -1,0 +1,17 @@
+# Build outputs & binaries
+dist/
+*.so
+*.dylib
+*.dll
+*.h
+
+# Runtime state
+*-state.json
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
